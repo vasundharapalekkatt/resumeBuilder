@@ -1,0 +1,15 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  /* background-color: rgb(40, 123, 123); */
+}
+.bg{
+  background-color: rgb(40, 123, 123);
+  color: white;
+}
+.box{
+  background-color: rgba(0, 0, 0, 0.223);
+  
+}

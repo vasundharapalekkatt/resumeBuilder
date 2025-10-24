@@ -1,0 +1,1 @@
+export const serverURL = 'https://resumebuilder-server-drit.onrender.com'
